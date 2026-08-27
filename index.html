@@ -17,13 +17,14 @@
     body {
       background: #080808;
       color: white;
-      line-height: 1.6;
     }
 
     header {
       background: #0d0d0d;
-      padding: 20px;
-      text-align: center;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       border-bottom: 1px solid #292929;
       position: sticky;
       top: 0;
@@ -31,23 +32,19 @@
     }
 
     .logo {
-      font-size: 28px;
-      font-weight: bold;
-      letter-spacing: 2px;
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: 1px;
     }
 
     .logo span {
       color: #d4af37;
     }
 
-    nav {
-      margin-top: 10px;
-    }
-
     nav a {
       color: white;
       text-decoration: none;
-      margin: 0 8px;
+      margin-left: 18px;
       font-size: 14px;
     }
 
@@ -56,20 +53,21 @@
     }
 
     .hero {
-      min-height: 80vh;
+      min-height: 78vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 40px 20px;
+      padding: 60px 20px;
       background:
-        radial-gradient(circle at center, #252525 0%, #080808 65%);
+        radial-gradient(circle at center, #301010 0%, #080808 55%);
     }
 
     .hero h1 {
-      font-size: clamp(42px, 10vw, 80px);
-      letter-spacing: 3px;
-      margin-bottom: 15px;
+      font-size: clamp(45px, 10vw, 90px);
+      font-weight: 900;
+      line-height: 0.95;
+      text-transform: uppercase;
     }
 
     .hero h1 span {
@@ -77,162 +75,151 @@
     }
 
     .hero p {
-      color: #cccccc;
+      margin: 25px auto;
+      max-width: 600px;
+      color: #cfcfcf;
       font-size: 18px;
-      margin-bottom: 30px;
+      line-height: 1.6;
     }
 
-    .tagline {
-      font-style: italic;
-      color: #d4af37;
-      margin-bottom: 30px;
-    }
-
-    .button {
+    .btn {
       display: inline-block;
-      padding: 14px 28px;
       background: #d4af37;
       color: #080808;
+      padding: 15px 28px;
+      border-radius: 4px;
       text-decoration: none;
       font-weight: bold;
-      border-radius: 4px;
-      margin: 5px;
-      transition: 0.3s;
+      margin-top: 10px;
     }
 
-    .button:hover {
-      transform: translateY(-3px);
+    .btn:hover {
       background: white;
     }
 
-    .button.dark {
-      background: transparent;
-      color: white;
-      border: 1px solid #d4af37;
-    }
-
     section {
-      padding: 70px 20px;
-      max-width: 1100px;
-      margin: auto;
+      padding: 70px 6%;
     }
 
     .section-title {
       text-align: center;
-      font-size: 34px;
-      margin-bottom: 15px;
+      margin-bottom: 40px;
     }
 
-    .section-title span {
-      color: #d4af37;
+    .section-title h2 {
+      font-size: 35px;
+      text-transform: uppercase;
     }
 
-    .section-text {
-      text-align: center;
-      color: #aaa;
-      max-width: 650px;
-      margin: 0 auto 40px;
+    .section-title p {
+      color: #999;
+      margin-top: 10px;
     }
 
     .products {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+      gap: 25px;
     }
 
     .product {
-      background: #111;
-      border: 1px solid #252525;
-      padding: 35px 20px;
-      text-align: center;
+      background: #121212;
+      border: 1px solid #292929;
       border-radius: 8px;
+      overflow: hidden;
       transition: 0.3s;
     }
 
     .product:hover {
-      transform: translateY(-5px);
+      transform: translateY(-7px);
       border-color: #d4af37;
     }
 
-    .product-icon {
-      font-size: 50px;
+    .product-image {
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #191919, #2a0909);
+      color: #777;
+      font-size: 16px;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-info h3 {
+      margin-bottom: 8px;
+    }
+
+    .price {
+      color: #d4af37;
+      font-weight: bold;
       margin-bottom: 15px;
     }
 
-    .product h3 {
-      margin-bottom: 10px;
-    }
-
-    .product p {
-      color: #999;
+    .buy {
+      display: inline-block;
+      background: #a00000;
+      color: white;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 4px;
       font-size: 14px;
+      font-weight: bold;
     }
 
     .about {
       background: #101010;
-      max-width: none;
-    }
-
-    .about-inner {
-      max-width: 850px;
-      margin: auto;
       text-align: center;
     }
 
-    .about-inner p {
+    .about p {
+      max-width: 750px;
+      margin: auto;
       color: #bbb;
-      margin-top: 20px;
+      line-height: 1.8;
+      font-size: 17px;
     }
 
     .contact {
       text-align: center;
     }
 
-    .contact-box {
-      background: #111;
-      border: 1px solid #292929;
-      padding: 35px 20px;
-      border-radius: 8px;
-      max-width: 650px;
-      margin: auto;
-    }
-
-    .contact-box p {
-      margin: 12px 0;
-      color: #ccc;
-    }
-
-    .contact-box a {
+    .contact a {
       color: #d4af37;
       text-decoration: none;
     }
 
     footer {
       background: #050505;
-      border-top: 1px solid #222;
       text-align: center;
-      padding: 30px 20px;
+      padding: 30px 15px;
       color: #777;
-      font-size: 13px;
+      border-top: 1px solid #222;
     }
 
-    .cuffs {
-      font-size: 45px;
-      margin-bottom: 10px;
+    footer strong {
+      color: #d4af37;
     }
 
     @media (max-width: 600px) {
+      header {
+        padding: 15px 4%;
+      }
+
       nav a {
-        margin: 0 4px;
+        margin-left: 8px;
         font-size: 12px;
       }
 
       .hero {
-        min-height: 75vh;
+        min-height: 70vh;
       }
 
       section {
-        padding: 55px 18px;
+        padding: 55px 5%;
       }
     }
   </style>
@@ -240,9 +227,10 @@
 
 <body>
 
-  <!-- HEADER -->
   <header>
-    <div class="logo">CONVICTED <span>FASHION</span> ⛓️</div>
+    <div class="logo">
+      CONVICTED<span>FASHION</span>
+    </div>
 
     <nav>
       <a href="#home">Home</a>
@@ -252,141 +240,139 @@
     </nav>
   </header>
 
-
-  <!-- HERO -->
   <section class="hero" id="home">
     <div>
-      <div class="cuffs">⛓️🔗</div>
-
-      <h1>CONVICTED <span>FASHION</span></h1>
-
-      <p class="tagline">
-        You're now convicted into the world of fashion.
-      </p>
+      <h1>CONVICTED<br><span>FASHION</span></h1>
 
       <p>
-        Bold style. Fresh looks. Street energy.<br>
-        Wear your confidence.
+        You're now convicted into the world of fashion.
+        Discover bold streetwear, fresh styles and pieces
+        made to make you stand out.
       </p>
 
-      <a href="#shop" class="button">SHOP NOW</a>
-      <a href="#contact" class="button dark">CONTACT US</a>
+      <a href="#shop" class="btn">SHOP NOW</a>
     </div>
   </section>
 
-
-  <!-- SHOP -->
   <section id="shop">
-    <h2 class="section-title">THE <span>COLLECTION</span></h2>
-
-    <p class="section-text">
-      Discover our latest fashion pieces. New products will be added
-      as they become available.
-    </p>
+    <div class="section-title">
+      <h2>Latest Drops</h2>
+      <p>Fresh pieces available now.</p>
+    </div>
 
     <div class="products">
 
       <div class="product">
-        <div class="product-icon">👕</div>
-        <h3>Streetwear</h3>
-        <p>Fresh and stylish pieces made for everyday confidence.</p>
+        <div class="product-image">
+          PRODUCT PHOTO
+        </div>
+
+        <div class="product-info">
+          <h3>Convicted T-Shirt</h3>
+          <div class="price">₦15,000</div>
+
+          <a
+            class="buy"
+            href="https://wa.me/2349025116829?text=Hello%20Convicted%20Fashion%2C%20I%20want%20to%20order%20the%20Convicted%20T-Shirt."
+            target="_blank">
+            ORDER NOW
+          </a>
+        </div>
       </div>
 
-      <div class="product">
-        <div class="product-icon">👟</div>
-        <h3>Footwear</h3>
-        <p>Step into your style with standout footwear.</p>
-      </div>
 
       <div class="product">
-        <div class="product-icon">🧢</div>
-        <h3>Accessories</h3>
-        <p>Complete your look with our fashion accessories.</p>
+        <div class="product-image">
+          PRODUCT PHOTO
+        </div>
+
+        <div class="product-info">
+          <h3>Streetwear Hoodie</h3>
+          <div class="price">₦25,000</div>
+
+          <a
+            class="buy"
+            href="https://wa.me/2349025116829?text=Hello%20Convicted%20Fashion%2C%20I%20want%20to%20order%20the%20Streetwear%20Hoodie."
+            target="_blank">
+            ORDER NOW
+          </a>
+        </div>
       </div>
 
+
       <div class="product">
-        <div class="product-icon">🔥</div>
-        <h3>New Arrivals</h3>
-        <p>Fresh drops and products available at the moment.</p>
+        <div class="product-image">
+          PRODUCT PHOTO
+        </div>
+
+        <div class="product-info">
+          <h3>Convicted Cap</h3>
+          <div class="price">₦10,000</div>
+
+          <a
+            class="buy"
+            href="https://wa.me/2349025116829?text=Hello%20Convicted%20Fashion%2C%20I%20want%20to%20order%20the%20Convicted%20Cap."
+            target="_blank">
+            ORDER NOW
+          </a>
+        </div>
       </div>
 
     </div>
   </section>
 
 
-  <!-- ABOUT -->
   <section class="about" id="about">
-    <div class="about-inner">
-
-      <h2 class="section-title">ABOUT <span>US</span></h2>
-
-      <p>
-        Convicted Fashion is more than just clothing.
-        It's a lifestyle built around confidence, individuality
-        and fearless style.
-      </p>
-
-      <p>
-        Once you discover your style, there's no going back.
-        You're officially convicted into the world of fashion.
-      </p>
-
+    <div class="section-title">
+      <h2>About Convicted Fashion</h2>
     </div>
+
+    <p>
+      Convicted Fashion is more than clothing.
+      It's an attitude, a lifestyle and a statement.
+      We believe fashion should give you confidence
+      and make people remember you.
+      <br><br>
+      <strong>You're now convicted into the world of fashion.</strong>
+    </p>
   </section>
 
 
-  <!-- CONTACT -->
   <section class="contact" id="contact">
+    <div class="section-title">
+      <h2>Get In Touch</h2>
+      <p>Ready to get convicted?</p>
+    </div>
 
-    <h2 class="section-title">GET IN <span>TOUCH</span></h2>
-
-    <p class="section-text">
-      Interested in an item or want to make an enquiry?
-      Contact Convicted Fashion directly.
+    <p>
+      WhatsApp:
+      <a href="https://wa.me/2349025116829" target="_blank">
+        +234 902 511 6829
+      </a>
     </p>
 
-    <div class="contact-box">
-
-      <p>
-        📞 Phone:
-        <a href="tel:+2349025116829">
-          +234 902 511 6829
-        </a>
-      </p>
-
-      <p>
-        📧 Email:
-        <a href="mailto:etimanthonyjay006@gmail.com">
-          etimanthonyjay006@gmail.com
-        </a>
-      </p>
-
-      <p>
-        🎵 TikTok:
-        <a href="https://www.tiktok.com/@tonijay001" target="_blank">
-          @tonijay001
-        </a>
-      </p>
-
-      <br>
-
-      <a
-        href="https://wa.me/2349025116829"
-        class="button"
-        target="_blank">
-        CHAT ON WHATSAPP
+    <p style="margin-top: 12px;">
+      Email:
+      <a href="mailto:etimanthonyjay006@gmail.com">
+        etimanthonyjay006@gmail.com
       </a>
+    </p>
 
-    </div>
-
+    <p style="margin-top: 12px;">
+      TikTok:
+      <a href="https://www.tiktok.com/@tonijay001" target="_blank">
+        @tonijay001
+      </a>
+    </p>
   </section>
 
 
-  <!-- FOOTER -->
   <footer>
-    <p>© 2026 Convicted Fashion. All Rights Reserved.</p>
-    <p>You're now convicted into the world of fashion. ⛓️</p>
+    © 2026 <strong>Convicted Fashion</strong>.
+    All Rights Reserved.
+    <br>
+    You're now convicted into the world of fashion.
   </footer>
 
 </body>
-  </html>
+</html>
